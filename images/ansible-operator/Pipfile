@@ -8,8 +8,9 @@ ansible-runner = "~=2.4.0"
 requests = "~=2.33.0"
 requests-unixsocket = "==0.4.1"
 ansible-core = "~=2.20.12"
-urllib3 = "~=2.7.0"
+urllib3 = "~=2.8.0"
 kubernetes = "==33.1.0"
+certifi = "==2026.10.19"
 
 [dev-packages]
 
