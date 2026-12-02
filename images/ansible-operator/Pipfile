@@ -7,7 +7,7 @@ name = "pypi"
 ansible-runner = "~=2.4.0"
 requests = "~=2.33.0"
 requests-unixsocket = "==0.4.1"
-ansible-core = "~=2.18.3"
+ansible-core = "~=2.20.12"
 urllib3 = "~=2.7.0"
 kubernetes = "==33.1.0"
 

@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "61f392d2df65ec7f5cccc0d8163aa1962e8834085740bc5f40c7ae149958a60c"
+            "sha256": "fa04feea6d6c5ba42324ffc225514c4f10c2eadbbd472037fe4a8d62be51bb69"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -18,12 +18,12 @@
     "default": {
         "ansible-core": {
             "hashes": [
-                "sha256:01012447a40dbcd429b76c0a2d9af46d21bb77b75d9261adbf6e0c8bdd32a5cb",
-                "sha256:f339cc73d74382d3b9bc74326e0dd7938fd20023f4aede40fffc2eaa8ffe694c"
+                "sha256:10689282a47d85ba5c304a4518e3afce645d318e2c5ef900253a5ad05cf07d58",
+                "sha256:49954cde5a65aea3066dbad29c579288644d9117c075a5d027790d963a820541"
             ],
             "index": "pypi",
-            "markers": "python_version >= '3.11'",
-            "version": "==2.18.18"
+            "markers": "python_version >= '3.12'",
+            "version": "==2.20.12"
         },
         "ansible-runner": {
             "hashes": [
@@ -463,11 +463,11 @@
         },
         "oauthlib": {
             "hashes": [
-                "sha256:0f0f8aa759826a193cf66c12ea1af1637f87b9b4622d46e866952bb022e538c9",
-                "sha256:88119c938d2b8fb88561af5f6ee0eec8cc8d552b7bb1f712743136eb7523b7a1"
+                "sha256:3d73febdb6faa00f277c81fb04be7b7586fb96fc3b7f0b9c772dada69a25ede7",
+                "sha256:498a298876e996301950a5b053d12c31628bb7b895db03666430c69ce182eb61"
             ],
-            "markers": "python_version >= '3.8'",
-            "version": "==3.3.1"
+            "markers": "python_version >= '3.9'",
+            "version": "==4.0.1"
         },
         "packaging": {
             "hashes": [
@@ -493,12 +493,11 @@
         },
         "pyasn1": {
             "hashes": [
-                "sha256:9c447d8431c947fe4c8febc4ed9e760bc29011a5b01e5c74b67025bd9fb8ce81",
-                "sha256:deda9277cfd454080ec40b207fb6df82206a3a2688735233cdcd8d3d565f088b"
+                "sha256:4017b0fce125096b8573b39c989fdb1a4b19cf761e683398184550fea0e66587",
+                "sha256:6b11616a6bcf3a40e635f082bb232fa57b5e0dd7f517bd7ddd69ec3794508a47"
             ],
-            "index": "pypi",
             "markers": "python_version >= '3.8'",
-            "version": "==0.6.4"
+            "version": "==0.6.5"
         },
         "pyasn1-modules": {
             "hashes": [
